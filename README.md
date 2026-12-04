@@ -2,7 +2,7 @@
 
 `Backend Developer (Java · Spring Boot · Local AI)`
 
-I'm a backend-focused software developer from Phnom Penh, Cambodia. I enjoy building secure and reliable systems with Java, Spring Boot and microservices, and I'm currently exploring local AI with LLMs and RAG. I trained at Korea Software HRD Center (KSHRD), and I'm always happy to learn, collaborate and grow with others. Thank you for visiting my profile! 😊
+I'm a backend-focused software developer from Phnom Penh, Cambodia. I enjoy building secure and reliable systems with Java, Spring Boot and microservices, and I'm currently exploring local AI with LLMs and RAG. I trained at Korea Software HRD Center (KSHRD), and I'm always happy to learn, collaborate and grow with others. Thank you for visiting my profile!
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-pmengheak.vercel.app-1B365D?style=for-the-badge&logo=vercel&logoColor=white)](https://pmengheak.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pheng_Mengheak-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/phengmengheak)
@@ -10,7 +10,7 @@ I'm a backend-focused software developer from Phnom Penh, Cambodia. I enjoy buil
 
 ---
 
-### 🧰 Languages and Tools
+### Languages and Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=java,spring,postgres,rabbitmq,docker,linux,nginx,aws,githubactions,nextjs,react,ts,tailwind,kotlin,git" />
@@ -18,7 +18,7 @@ I'm a backend-focused software developer from Phnom Penh, Cambodia. I enjoy buil
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 - **Cortex Platform**: a community learning platform with real-time chat and an AI study assistant *(Spring Boot, Next.js, FastAPI, Ollama)*
 - **InsightHub**: an AI learning assistant that turns lectures into summaries, quizzes and flashcards *(Spring Boot, PostgreSQL, Keycloak)*
@@ -26,6 +26,6 @@ I'm a backend-focused software developer from Phnom Penh, Cambodia. I enjoy buil
 
 ---
 
-### 📫 Let's Connect
+### Let's Connect
 
 I'm always open to new opportunities, learning and collaboration. Please feel free to reach out. I'd be glad to hear from you!
