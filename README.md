@@ -13,7 +13,7 @@ I'm a backend-focused software developer from Phnom Penh, Cambodia. I enjoy buil
 ### 🧰 Languages and Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,kafka,rabbitmq,docker,linux,nginx,aws,githubactions,nextjs,react,ts,tailwind,kotlin,git" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,rabbitmq,docker,linux,nginx,aws,githubactions,nextjs,react,ts,tailwind,kotlin,git" />
 </p>
 
 ---
